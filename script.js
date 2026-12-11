@@ -1,3 +1,3 @@
-$("#licht").click(function(){
+$("#donker").click(function(){
 $("background-color", "grey");
 });
