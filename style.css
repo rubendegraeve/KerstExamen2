@@ -5,3 +5,9 @@ img {
 .Titel1{
     color: blue;
 }
+
+.tekst-kader {
+    align-items: flex-end;
+  border: 2px solid #333;     /* Dikte, stijl en kleur van de rand */
+  border-radius: 8px;          /* Optioneel: ronde hoeken */
+  padding: 20px;              }
